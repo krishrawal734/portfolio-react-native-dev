@@ -293,7 +293,7 @@ export const portfolioData = {
       location: "Ahmedabad, India",
       period: "2025 – 2026",
       type: "Professional Training",
-      companyUrl: "https://www.trentiums.com/",
+      companyUrl: "https://www.felix-its.com/",
       description: "Completed practical training in Frontend Web Development, focusing on HTML, CSS, JavaScript, React.js, and modern frontend technologies.",
       achievements: [
         "Completed practical training in Frontend Web Development, focusing on HTML, CSS, JavaScript, React.js, and modern frontend technologies.",
@@ -306,6 +306,7 @@ export const portfolioData = {
     {
       role: "Integrated BCA (Bachelor of Computer Applications)",
       company: "Pragati College (GGTU)",
+       companyUrl: "https://pragatigroups.org/",
       location: "Rajasthan, India",
       period: "2024 – Present",
       type: "Education & Degree",
