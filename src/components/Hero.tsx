@@ -8,13 +8,15 @@ import {
   Layers, 
   ShieldCheck, 
   Smartphone,
-  MapPin
+  MapPin,
+  FileText
 } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 import { PhoneSimulator } from './PhoneSimulator';
 
 interface HeroProps {
   onContactClick: () => void;
+  onResumeClick?: () => void;
 }
 
 const titles = [
@@ -34,7 +36,7 @@ const WhatsAppIcon: React.FC<{ className?: string }> = ({ className = "w-4 h-4" 
   </svg>
 );
 
-export const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
+export const Hero: React.FC<HeroProps> = ({ onContactClick, onResumeClick }) => {
   const { personal } = portfolioData;
 
   const [titleIndex, setTitleIndex] = useState(0);
@@ -152,6 +154,25 @@ export const Hero: React.FC<HeroProps> = ({ onContactClick }) => {
                 <span>View Featured Projects</span>
                 <ArrowRight className="w-4 h-4" />
               </a>
+
+              {onResumeClick ? (
+                <button
+                  onClick={onResumeClick}
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-semibold text-sm text-cyan-300 bg-cyan-950/40 hover:bg-cyan-900/50 border border-cyan-500/30 hover:border-cyan-400 transition-all hover:-translate-y-0.5 active:scale-98"
+                >
+                  <FileText className="w-4 h-4 text-cyan-400" />
+                  <span>View Resume</span>
+                </button>
+              ) : (
+                <a
+                  href="/Krish_Rawal_Resume.pdf"
+                  download="Krish_Rawal_Resume.pdf"
+                  className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-5 py-3.5 rounded-xl font-semibold text-sm text-cyan-300 bg-cyan-950/40 hover:bg-cyan-900/50 border border-cyan-500/30 hover:border-cyan-400 transition-all hover:-translate-y-0.5 active:scale-98"
+                >
+                  <FileText className="w-4 h-4 text-cyan-400" />
+                  <span>Resume (PDF)</span>
+                </a>
+              )}
 
               <button
                 onClick={onContactClick}

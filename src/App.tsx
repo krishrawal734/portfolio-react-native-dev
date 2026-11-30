@@ -55,7 +55,10 @@ export const App: React.FC = () => {
       />
 
       <main className="w-full overflow-x-hidden">
-        <Hero onContactClick={handleContactClick} />
+        <Hero
+          onContactClick={handleContactClick}
+          onResumeClick={() => setResumeModalOpen(true)}
+        />
         <Projects />
         <Skills />
         <ExpoShowcase />

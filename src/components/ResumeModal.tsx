@@ -48,13 +48,23 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           </div>
 
           <div className="flex items-center gap-2 shrink-0 ml-2">
+            <a
+              href="/Krish_Rawal_Resume.pdf"
+              download="Krish_Rawal_Resume.pdf"
+              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-[11px] sm:text-xs font-semibold shadow-md transition-all active:scale-98"
+              title="Download original resume PDF"
+            >
+              <Download className="w-3.5 h-3.5" />
+              <span>Download PDF</span>
+            </a>
+
             <button
               onClick={handlePrint}
-              className="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-[11px] sm:text-xs font-semibold shadow-md transition-all active:scale-98"
+              className="hidden xs:inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 text-[11px] sm:text-xs font-semibold transition-all active:scale-98"
               title="Open print-ready view to save as PDF"
             >
-              <Printer className="w-3.5 h-3.5" />
-              <span>Print / PDF</span>
+              <Printer className="w-3.5 h-3.5 text-cyan-400" />
+              <span>Print View</span>
             </button>
 
             <button
@@ -118,31 +128,43 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           {/* Core Technical Arsenal */}
           <div className="space-y-3">
             <h4 className="text-xs font-bold text-brand-400 uppercase tracking-wider font-mono">
-              Technical Arsenal
+              Technical Skills
             </h4>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
               <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800">
-                <span className="font-semibold text-white block mb-1">Mobile Development</span>
+                <span className="font-semibold text-white block mb-1">Mobile Frameworks</span>
                 <span className="text-slate-400 leading-relaxed">
-                  React Native, Expo SDK 52, Expo Router v4, NativeWind (Tailwind), expo-location (Anti-Mock GPS), expo-print, Reanimated 3
+                  React Native, Expo SDK 52, Expo Router (v4), NativeWind (Tailwind CSS)
                 </span>
               </div>
               <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800">
-                <span className="font-semibold text-white block mb-1">Frontend & Web</span>
+                <span className="font-semibold text-white block mb-1">Frontend & Languages</span>
                 <span className="text-slate-400 leading-relaxed">
-                  React.js, TypeScript, JavaScript (ES6+), Next.js, HTML5, CSS3, Vite, Tailwind CSS, Bootstrap 5
+                  TypeScript, JavaScript (ES6+), React.js, Next.js, HTML5, CSS3
                 </span>
               </div>
               <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800">
-                <span className="font-semibold text-white block mb-1">State, Data & APIs</span>
+                <span className="font-semibold text-white block mb-1">Native Device APIs</span>
                 <span className="text-slate-400 leading-relaxed">
-                  Redux Toolkit, Context API, Supabase (PostgreSQL & RLS), RESTful APIs, Axios, WebSockets, JWT
+                  expo-location (Mock GPS Detection), expo-print, expo-sharing, Biometrics
+                </span>
+              </div>
+              <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800">
+                <span className="font-semibold text-white block mb-1">State & Data</span>
+                <span className="text-slate-400 leading-relaxed">
+                  Redux Toolkit, Context API, Supabase, PostgreSQL, TanStack Query
+                </span>
+              </div>
+              <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800">
+                <span className="font-semibold text-white block mb-1">APIs & Networking</span>
+                <span className="text-slate-400 leading-relaxed">
+                  RESTful APIs, Axios, WebSockets (Realtime Chat), JSON Web Tokens (JWT)
                 </span>
               </div>
               <div className="p-3 rounded-xl bg-slate-950/80 border border-slate-800">
                 <span className="font-semibold text-white block mb-1">DevOps & Tooling</span>
                 <span className="text-slate-400 leading-relaxed">
-                  EAS Build & Updates (OTA), Git, GitHub, Vercel, Netlify, Maestro E2E, Postman, VS Code
+                  EAS Build & Updates (OTA), Git, GitHub, Vite, Vercel, Netlify, Maestro E2E
                 </span>
               </div>
             </div>
@@ -151,7 +173,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
           {/* Work Experience */}
           <div className="space-y-4">
             <h4 className="text-xs font-bold text-brand-400 uppercase tracking-wider font-mono">
-              Work Experience & Internship
+              Professional Experience
             </h4>
 
             {experiences.map((exp, idx) => (
@@ -188,30 +210,58 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
             ))}
           </div>
 
-          {/* Featured Production Projects */}
+          {/* Featured Production & Open-Source Projects */}
           <div className="space-y-4">
             <h4 className="text-xs font-bold text-brand-400 uppercase tracking-wider font-mono">
-              Key Production Projects
+              Featured Production & Open-Source Projects
             </h4>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+              {/* WorkPulse */}
               <div className="p-3.5 rounded-2xl bg-slate-950/80 border border-slate-800 space-y-1.5">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-white">WorkPulse (Payroll & Attendance)</span>
+                  <span className="font-bold text-white">WorkPulse — Attendance & Payroll</span>
                   <a href="https://github.com/krishrawal734/payroll-attendance-app" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline text-[10px]">GitHub ↗</a>
                 </div>
+                <span className="text-[10px] font-mono text-brand-400 block">React Native • Expo SDK 52</span>
                 <p className="text-[11px] text-slate-400 leading-relaxed">
-                  Expo SDK 52 mobile app with mock-location anti-fraud GPS detection, automated night shift overtime rules (checkout &gt;= 19:00), and PDF payslip generator.
+                  Full-featured attendance system using Expo Router v4 with GPS tracking and anti-fraud Mock Location detection via expo-location. Automated Night Shift Overtime Rules after 7:00 PM and dynamic PDF generation.
                 </p>
               </div>
 
+              {/* Air-DropX */}
               <div className="p-3.5 rounded-2xl bg-slate-950/80 border border-slate-800 space-y-1.5">
                 <div className="flex items-center justify-between">
-                  <span className="font-bold text-white">Land Survey Gujarat</span>
+                  <span className="font-bold text-white">Air-DropX — File Sharing App</span>
+                  <a href="https://github.com/krishrawal734/File-Sharing-App" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline text-[10px]">GitHub ↗</a>
+                </div>
+                <span className="text-[10px] font-mono text-brand-400 block">Expo SDK 57 • TypeScript • QR Code</span>
+                <p className="text-[11px] text-slate-400 leading-relaxed">
+                  Cross-platform file-sharing mobile app with local server functionality for device-to-device transfers, QR code pairing, camera integration, and NativeWind styling.
+                </p>
+              </div>
+
+              {/* Land Survey Gujarat */}
+              <div className="p-3.5 rounded-2xl bg-slate-950/80 border border-slate-800 space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <span className="font-bold text-white">Land Survey Gujarat — Records Platform</span>
                   <a href="https://land-survey-gujarat-enos.vercel.app" target="_blank" rel="noopener noreferrer" className="text-emerald-400 hover:underline text-[10px]">Live Demo ↗</a>
                 </div>
+                <span className="text-[10px] font-mono text-emerald-400 block">React.js • TypeScript • Vite</span>
                 <p className="text-[11px] text-slate-400 leading-relaxed">
-                  React + TypeScript platform exploring Gujarat land survey numbers, 7/12 & 8A records, village maps, and land resources with instant search indexing.
+                  High-speed search platform for Gujarat citizens to query land survey records, 7/12 & 8A village data, and revenue info across 33 districts with instant filter lookups.
+                </p>
+              </div>
+
+              {/* Personal Portfolio */}
+              <div className="p-3.5 rounded-2xl bg-slate-950/80 border border-slate-800 space-y-1.5">
+                <div className="flex items-center justify-between">
+                  <span className="font-bold text-white">Personal Developer Portfolio</span>
+                  <a href="https://github.com/krishrawal734/portfolio-react-native-dev" target="_blank" rel="noopener noreferrer" className="text-cyan-400 hover:underline text-[10px]">GitHub ↗</a>
+                </div>
+                <span className="text-[10px] font-mono text-purple-400 block">React.js • TypeScript • Vite</span>
+                <p className="text-[11px] text-slate-400 leading-relaxed">
+                  Responsive portfolio showcasing technical skills, professional experience, interactive iPhone simulator, and open-source project velocity.
                 </p>
               </div>
             </div>
@@ -226,26 +276,38 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({ isOpen, onClose }) => 
               <div>
                 <span className="font-bold text-white">Integrated BCA (Bachelor of Computer Applications)</span>
                 <span className="text-slate-400 block sm:inline sm:ml-1.5">• Pragati College (GGTU)</span>
+                <p className="text-[11px] text-slate-400 mt-1">Core Coursework: Data Structures & Algorithms, Object-Oriented Programming (OOP), Relational Database Management Systems (RDBMS/SQL), Modern Web Architecture.</p>
               </div>
-              <span className="text-slate-400 font-mono text-[11px]">2024 - Present | Rajasthan, India</span>
+              <span className="text-slate-400 font-mono text-[11px] shrink-0">2024 – Present | Rajasthan, India</span>
             </div>
           </div>
 
         </div>
 
         {/* Modal Footer */}
-        <div className="flex items-center justify-between px-4 sm:px-6 py-3 sm:py-4 border-t border-slate-800 bg-slate-950/80">
-          <button
-            onClick={handlePrint}
-            className="inline-flex items-center gap-1.5 px-3.5 sm:px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-bold shadow-md transition-all active:scale-98"
-          >
-            <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
-            <span>Download PDF / Print</span>
-          </button>
+        <div className="flex flex-wrap items-center justify-between gap-2.5 px-4 sm:px-6 py-3 sm:py-4 border-t border-slate-800 bg-slate-950/80">
+          <div className="flex items-center gap-2">
+            <a
+              href="/Krish_Rawal_Resume.pdf"
+              download="Krish_Rawal_Resume.pdf"
+              className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-500 text-white text-xs font-bold shadow-md transition-all active:scale-98"
+            >
+              <Download className="w-4 h-4" />
+              <span>Download Original PDF</span>
+            </a>
+
+            <button
+              onClick={handlePrint}
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-300 hover:text-white text-xs font-semibold transition-all active:scale-98"
+            >
+              <Printer className="w-3.5 h-3.5 text-cyan-400" />
+              <span>Print View</span>
+            </button>
+          </div>
 
           <button
             onClick={onClose}
-            className="px-3.5 sm:px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white text-xs font-semibold transition-all active:scale-98"
+            className="px-4 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white text-xs font-semibold transition-all active:scale-98 ml-auto"
           >
             Close Preview
           </button>

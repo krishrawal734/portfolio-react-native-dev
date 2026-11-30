@@ -220,25 +220,25 @@ export const portfolioData = {
       screenColor: "from-amber-600 to-red-900"
     },
     {
-      id: "file-sharing-app",
-      title: "Cross-Device File Sharing App",
-      tagline: "Frictionless cross-platform file transfer between mobile and desktop",
-      description: "A fast, cross-platform file sharing solution designed with React Native, Expo, and Web technologies. Allows users to transfer documents, media, and folders across Android, iOS, and desktop browsers with QR code pairing.",
+      id: "air-dropx-file-sharing",
+      title: "Air-DropX – Cross-Platform File Sharing App",
+      tagline: "Cross-platform device-to-device file transfer with QR code pairing and local server",
+      description: "A fast, cross-platform file sharing mobile application built with React Native, Expo SDK 57, and TypeScript. Supports device-to-device file transfers with local server functionality, QR code generation, camera pairing, and media access using NativeWind and Tailwind CSS.",
       category: "Mobile App",
-      featured: false,
-      platform: ["iOS", "Android", "Web"],
+      featured: true,
+      platform: ["iOS", "Android", "Expo", "Web"],
       image: "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
       stats: [
-        { label: "Transfer", value: "High Speed" },
-        { label: "Pairing", value: "QR Code" },
-        { label: "Stack", value: "Expo + Web" }
+        { label: "Transfer", value: "P2P Local" },
+        { label: "Pairing", value: "QR Camera" },
+        { label: "Expo SDK", value: "SDK 57" }
       ],
-      tags: ["Expo", "React Native", "TypeScript", "File System API", "QR Code Scanner"],
+      tags: ["React Native", "Expo SDK 57", "TypeScript", "QR Code", "NativeWind", "File System API"],
       features: [
-        "Instant device pairing via dynamic QR code scanning",
-        "Progress bar tracking with chunked upload and download handlers",
-        "Support for photos, videos, and multi-file archives",
-        "Clean mobile-first UI with dark mode support"
+        "Device-to-device file sharing via integrated local server workflows",
+        "QR code generation and camera integration for instant connection pairing",
+        "Document, photo, and media file picker with chunked delivery",
+        "Responsive, modern mobile interface built with NativeWind and Tailwind CSS"
       ],
       demoUrl: "https://github.com/krishrawal734/File-Sharing-App",
       githubUrl: "https://github.com/krishrawal734/File-Sharing-App",
@@ -273,46 +273,48 @@ export const portfolioData = {
 
   experiences: [
     {
-      role: "Frontend Developer",
-      company: "Felix ITs System Ahmedabad",
-      location: "Ahmedabad, Gujarat, India",
-      period: "2025 ",
-      type: "Professional Role",
-      description: "Developing cross-platform mobile applications using React Native & Expo along with high-performance responsive web applications in React and TypeScript.",
-      achievements: [
-        "Architected 'WorkPulse', an Expo SDK 52 mobile application featuring anti-fraud GPS attendance capture, night shift overtime calculations, and Supabase integration.",
-        "Created production-grade React & Vite web applications including 'Land Survey Gujarat' deployed live on Vercel.",
-        "Built modular UI systems using Tailwind CSS and NativeWind, ensuring pixel-perfect parity across iOS, Android, and web screens."
-      ],
-      techStack: ["React Native", "Expo SDK 52", "React.js", "TypeScript", "NativeWind", "Supabase", "Tailwind CSS"]
-    },
-    {
       role: "Frontend Developer Intern",
       company: "Trentium Solution (Trentiums)",
       companyUrl: "https://www.trentiums.com/",
-      location: "Ahmedabad, Gujarat, India",
-      period: "2026",
+      location: "Ahmedabad, India",
+      period: "2026 – Present",
       type: "Internship",
-      description: "Completed frontend development internship at Trentiums, engineering modern web components, optimizing responsive user interfaces, and integrating RESTful APIs for client digital solutions.",
+      description: "Developing cross-platform mobile applications using Expo and TypeScript, including enterprise attendance and payroll systems.",
       achievements: [
-        "Built responsive, accessible UI modules using React.js, modern JavaScript (ES6+), and Tailwind CSS.",
-        "Collaborated with cross-functional teams to integrate backend REST APIs and improve web performance.",
-        "Practiced production-level Git branching workflows, peer code reviews, and cross-browser quality assurance."
+        "Worked on React Native mobile application development using Expo and TypeScript.",
+        "Developed and enhanced WorkPulse, an employee attendance and payroll application with features such as location tracking, attendance management, and automated night-shift overtime calculations.",
+        "Integrated Supabase and PostgreSQL for authentication, database management, and real-time data synchronization. Built reusable mobile UI components."
       ],
-      techStack: ["React Native", "Expo SDK 52", "React.js", "JavaScript (ES6+)", "TypeScript", "Tailwind CSS", "Bootstrap", "REST APIs", "Git"]
+      techStack: ["React Native", "Expo SDK 52", "TypeScript", "Supabase", "PostgreSQL", "NativeWind"]
     },
     {
-      role: "Integrated BCA (Computer Applications)",
-      company: "Pragati College, Associated with GGTU",
-      location: "Rajasthan, India",
-      period: "2024 - 2027",
-      type: "Education & Degree",
-      description: "Undergraduate study focusing on software engineering, data structures, database management systems (DBMS), and modern full-stack application development.",
+      role: "Frontend Developer Training",
+      company: "Felix ITs System",
+      location: "Ahmedabad, India",
+      period: "2025 – 2026",
+      type: "Professional Training",
+      companyUrl: "https://www.trentiums.com/",
+      description: "Completed practical training in Frontend Web Development, focusing on HTML, CSS, JavaScript, React.js, and modern frontend technologies.",
       achievements: [
-        "Maintained 63+ public repositories on GitHub showcasing practical projects in React, React Native, TypeScript, and APIs.",
-        "Active contributor to mobile and open-source frontend developer tools."
+        "Completed practical training in Frontend Web Development, focusing on HTML, CSS, JavaScript, React.js, and modern frontend technologies.",
+        "Developed responsive and user-friendly web applications using React.js, reusable components, and modern UI development practices.",
+        "Worked with Redux for state management and integrated REST APIs using Axios.",
+        "Gained hands-on experience with Git, GitHub, Vite, and Vercel for version control, project development, and deployment."
       ],
-      techStack: ["Computer Science", "Data Structures", "DBMS / SQL", "Web Technologies", "OOP"]
+      techStack: ["HTML5", "CSS3", "JavaScript (ES6+)", "React.js", "Redux", "REST APIs", "Git", "GitHub", "Vite", "Vercel"]
+    },
+    {
+      role: "Integrated BCA (Bachelor of Computer Applications)",
+      company: "Pragati College (GGTU)",
+      location: "Rajasthan, India",
+      period: "2024 – Present",
+      type: "Education & Degree",
+      description: "Core Coursework: Data Structures & Algorithms, Object-Oriented Programming (OOP), Relational Database Management Systems (RDBMS/SQL), Modern Web Architecture.",
+      achievements: [
+        "Focusing on computer science fundamentals, data structures, algorithms, and software engineering.",
+        "Actively maintaining 63+ open-source repositories on GitHub with clean architecture."
+      ],
+      techStack: ["Data Structures", "Algorithms", "OOP", "RDBMS / SQL", "Modern Web Architecture"]
     }
   ] as Experience[],
 
