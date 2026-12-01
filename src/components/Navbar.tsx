@@ -60,7 +60,7 @@ export const Navbar: React.FC<NavbarProps> = ({ darkMode, setDarkMode, onContact
                 </span>
               </div>
               <span className={`text-[10px] sm:text-[11px] font-mono tracking-tight truncate ${darkMode ? 'text-slate-400' : 'text-slate-500'}`}>
-                React Native Engineer
+                React Native Developer
               </span>
             </div>
           </a>
